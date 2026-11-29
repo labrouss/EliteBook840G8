@@ -1083,7 +1083,7 @@
                     <key>BundlePath</key>
                     <string>WhateverXe.kext</string>
                     <key>Comment</key>
-                    <string>V0.8.0</string>
+                    <string>V0.8.3</string>
                     <key>Enabled</key>
                     <true/>
                     <key>ExecutablePath</key>
@@ -1101,7 +1101,7 @@
                     <key>BundlePath</key>
                     <string>S0ixStandby.kext</string>
                     <key>Comment</key>
-                    <string>V0.5.1</string>
+                    <string>V0.5.6</string>
                     <key>Enabled</key>
                     <true/>
                     <key>ExecutablePath</key>
@@ -1324,7 +1324,7 @@
                     <key>bluetoothInternalControllerInfo</key>
                     <data>AAAAAAAAAAAAAAAAAAA=</data>
                     <key>boot-args</key>
-                    <string>alcid=11 alc-delay=1000  -allow3d -disablegfxfirmware watchdog=0 -vi2c-force-polling -wegnoegpu -tb2pciout -llilubetaall msgbuf=1048576  keepsyms=1 -igfxdvmt -tgldmic rtcfx_exclude=80-AB -s0ixdbg -s0ixwifipm -s0ixacnortc </string>
+                    <string>alcid=11 alc-delay=1000  -allow3d -disablegfxfirmware watchdog=0 -vi2c-force-polling -wegnoegpu -tb2pciout -llilubetaall msgbuf=1048576  keepsyms=1 -igfxdvmt -tgldmic rtcfx_exclude=80-AB -s0ixdbg -s0ixwifipm s0ixtrace=0xC0 -wex-tgl-s0-csb-resync -nodisplaysleepDC6 </string>
                     <key>csr-active-config</key>
                     <data>AwgAAA==</data>
                     <key>prev-lang:kbd</key>
