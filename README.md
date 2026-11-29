@@ -2,7 +2,7 @@
 
 
 
-EliteBook 840 G8 - Tiger Lake Hackintosh
+EliteBook 840 G8 (System BIOS (T37 Ver. 0.1.19.00 11/19/2024)- Tiger Lake Hackintosh
 
 
 
