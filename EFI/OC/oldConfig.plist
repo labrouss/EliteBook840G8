@@ -158,14 +158,6 @@
                     <key>Path</key>
                     <string>SSDT-BATFULL.aml</string>
                 </dict>
-                <dict>
-                    <key>Comment</key>
-                    <string></string>
-                    <key>Enabled</key>
-                    <true/>
-                    <key>Path</key>
-                    <string>SSDT-LIDWAKE.aml</string>
-                </dict>
             </array>
             <key>Delete</key>
             <array>
@@ -1021,7 +1013,7 @@
                     <key>Comment</key>
                     <string>V2.3.0</string>
                     <key>Enabled</key>
-                    <true/>
+                    <false/>
                     <key>ExecutablePath</key>
                     <string>Contents/MacOS/AirportItlwm</string>
                     <key>MaxKernel</key>
@@ -1073,7 +1065,7 @@
                     <key>BundlePath</key>
                     <string>IntelBTUnified.kext</string>
                     <key>Comment</key>
-                    <string>V1.0.0</string>
+                    <string>V1.2.0</string>
                     <key>Enabled</key>
                     <true/>
                     <key>ExecutablePath</key>
@@ -1091,7 +1083,7 @@
                     <key>BundlePath</key>
                     <string>WhateverXe.kext</string>
                     <key>Comment</key>
-                    <string>V0.8.3</string>
+                    <string>V0.8.7</string>
                     <key>Enabled</key>
                     <true/>
                     <key>ExecutablePath</key>
@@ -1109,11 +1101,83 @@
                     <key>BundlePath</key>
                     <string>S0ixStandby.kext</string>
                     <key>Comment</key>
-                    <string>V0.5.6</string>
+                    <string>V0.12.2</string>
                     <key>Enabled</key>
                     <true/>
                     <key>ExecutablePath</key>
                     <string>Contents/MacOS/S0ixStandby</string>
+                    <key>MaxKernel</key>
+                    <string></string>
+                    <key>MinKernel</key>
+                    <string></string>
+                    <key>PlistPath</key>
+                    <string>Contents/Info.plist</string>
+                </dict>
+                <dict>
+                    <key>Arch</key>
+                    <string>Any</string>
+                    <key>BundlePath</key>
+                    <string>DeepIdleInputWake.kext</string>
+                    <key>Comment</key>
+                    <string>V1.1.1</string>
+                    <key>Enabled</key>
+                    <true/>
+                    <key>ExecutablePath</key>
+                    <string>Contents/MacOS/DeepIdleInputWake</string>
+                    <key>MaxKernel</key>
+                    <string></string>
+                    <key>MinKernel</key>
+                    <string></string>
+                    <key>PlistPath</key>
+                    <string>Contents/Info.plist</string>
+                </dict>
+                <dict>
+                    <key>Arch</key>
+                    <string>Any</string>
+                    <key>BundlePath</key>
+                    <string>BTLEAdvFixup-sonoma.kext</string>
+                    <key>Comment</key>
+                    <string>V0.9.13</string>
+                    <key>Enabled</key>
+                    <true/>
+                    <key>ExecutablePath</key>
+                    <string>Contents/MacOS/BTLEAdvFixup</string>
+                    <key>MaxKernel</key>
+                    <string>23.99.99</string>
+                    <key>MinKernel</key>
+                    <string>23.0.0</string>
+                    <key>PlistPath</key>
+                    <string>Contents/Info.plist</string>
+                </dict>
+                <dict>
+                    <key>Arch</key>
+                    <string>Any</string>
+                    <key>BundlePath</key>
+                    <string>ForbiddenItlwm-sonoma.kext</string>
+                    <key>Comment</key>
+                    <string>V0.7.0</string>
+                    <key>Enabled</key>
+                    <true/>
+                    <key>ExecutablePath</key>
+                    <string>Contents/MacOS/ForbiddenItlwm</string>
+                    <key>MaxKernel</key>
+                    <string>23.99.99</string>
+                    <key>MinKernel</key>
+                    <string>23.0.0</string>
+                    <key>PlistPath</key>
+                    <string>Contents/Info.plist</string>
+                </dict>
+                <dict>
+                    <key>Arch</key>
+                    <string>Any</string>
+                    <key>BundlePath</key>
+                    <string>OpenUSB4.kext</string>
+                    <key>Comment</key>
+                    <string>V0.12.0</string>
+                    <key>Enabled</key>
+                    <true/>
+                    <key>ExecutablePath</key>
+                    <string>Contents/MacOS/OpenUSB4</string>
                     <key>MaxKernel</key>
                     <string></string>
                     <key>MinKernel</key>
@@ -1332,7 +1396,7 @@
                     <key>bluetoothInternalControllerInfo</key>
                     <data>AAAAAAAAAAAAAAAAAAA=</data>
                     <key>boot-args</key>
-                    <string>alcid=11 alc-delay=1000  -allow3d -disablegfxfirmware watchdog=0 -vi2c-force-polling -wegnoegpu -tb2pciout -llilubetaall msgbuf=1048576  keepsyms=1 -igfxdvmt -tgldmic rtcfx_exclude=80-AB -s0ixdbg -s0ixwifipm -s0ixacnortc -wex-s0-csb-resync </string>
+                    <string>alcid=11 alc-delay=1000  -allow3d -disablegfxfirmware watchdog=0 -vi2c-force-polling -wegnoegpu -tb2pciout -llilubetaall msgbuf=1048576  keepsyms=1 -igfxdvmt -tgldmic rtcfx_exclude=80-AB -s0ixdbg -s0ixwifipm s0ixtrace=0xC0 -wex-tgl-s0-csb-resync -nodisplaysleepDC6 -s0ixhdapm s0ixhdapg=0 -s0ixishpm s0ixishdelay=240 -s0ixecwake -s0ixecfilter -s0ixtbtdiag -s0ixpcidump -s0ixpmcdump -wex-tc-bootstrap -wex-tc-aux -wex-tbt-dp -s0ixpmtdump </string>
                     <key>csr-active-config</key>
                     <data>AwgAAA==</data>
                     <key>prev-lang:kbd</key>
